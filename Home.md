@@ -210,25 +210,25 @@ Create a new person
 
 ### /backend/api
 ```
-database/                       ===> database layer
+database/                           ===> database layer
 	sequelizeDbAdapter/         ===> sequelize db adapter
-		models/			        ===> definition of models
-			person.js	        ---> definition of person model
-		index.js		        ---> sequelize db adapter entry point
-routes/                         ===> api routes definition
-	index.js					---> routes definition entry point
-handlers/						===> api business logic
-	index.js					---> api business logic entry point
-	persons.js					---> person resource business logic
-server/							===> api server definition
-	index.js					---> api server entry point
-test/							===> tests definitions
-	persons-test.js				---> tests of person resource
-	test.db						---> testing sqlite database
-node_modules/					===> dependencies
-index.js						---> api server app
-package.json					---> dependencies manifest
-config.json						---> config file
+		models/	            ===> definition of models
+		person.js	    ---> definition of person model
+		index.js            ---> sequelize db adapter entry point
+routes/                             ===> api routes definition
+	index.js	            ---> routes definition entry point
+handlers/			    ===> api business logic
+	index.js		    ---> api business logic entry point
+	persons.js		    ---> person resource business logic
+server/				    ===> api server definition
+	index.js		    ---> api server entry point
+test/				    ===> tests definitions
+	persons-test.js		    ---> tests of person resource
+	test.db			    ---> testing sqlite database
+node_modules/			    ===> dependencies
+index.js			    ---> api server app
+package.json			    ---> dependencies manifest
+config.json			    ---> config file
 
 ```
 ### /backend/assets/web_app_server
@@ -240,31 +240,31 @@ index.js            ---> entry point of server app
 ```
 ### /frontend
 ```
-css/                                    ===> stylesheets
-	main.css							---> main stylesheet
-dist/									===> bundle directory
-	bundle.js							---> spa one file bundle
-js/										===> javascript sources
-	business/							===> api access logic
-		api.js							---> api access logic entry point
-	components/							===> dumb react components
+css/                                            ===> stylesheets
+	main.css				---> main stylesheet
+dist/						===> bundle directory
+	bundle.js				---> spa one file bundle
+js/						===> javascript sources
+	business/				===> api access logic
+		api.js				---> api access logic entry point
+	components/				===> dumb react components
 		confirmOrCancelButtonGroup.js	---> component that is a groups of buttons (confirm and cancel)
-		navbar.js	 					---> top navigation bar
-		personInfosForm.js				---> group of three textfields to enter persons infos + validation
+		navbar.js	 		---> top navigation bar
+		personInfosForm.js		---> group of three textfields to enter persons infos + validation
 		personsTable.js                 ---> table for person infos
-		textField.js					---> textfield with validation mechanism
-	containers/							===> smart react components
-		app.js							---> main app layout
-		createPersonForm.js				---> create a person page
-		searchPersonForm.js				---> search a person page
-		updatePersonForm.js				---> update a person page
-	index.js							---> app entry point
-node_modules/							===> dependencies
-.babelrc								---> transpiler config file
-config.json								---> spa config file
-index.html								---> main web page to stick spa
-package.json							---> dependencies manifest
-webpack.confing.js						---> bundler config file
+		textField.js			---> textfield with validation mechanism
+	containers/				===> smart react components
+		app.js				---> main app layout
+		createPersonForm.js		---> create a person page
+		searchPersonForm.js	        ---> search a person page
+		updatePersonForm.js		---> update a person page
+	index.js				---> app entry point
+node_modules/				        ===> dependencies
+.babelrc				        ---> transpiler config file
+config.json					---> spa config file
+index.html					---> main web page to stick spa
+package.json					---> dependencies manifest
+webpack.confing.js				---> bundler config file
 ```
 
 
