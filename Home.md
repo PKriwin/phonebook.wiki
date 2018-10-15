@@ -6,6 +6,19 @@ The project is has 3 parts;
 
 # REST API
 
+## Server
+The API server (`/backend/api/server`) is a class that takes an option object as a constructor with the following structure:
+
+```
+{
+   host: 'localhost',                    // host of the server
+   port: 3000,                           // port of the server
+   routes: [ route1, route2, ... ]       // array of hapijs standard route objects
+   dbAdapter: new dbAdapter(options)     // see "database" section below
+}
+``` 
+To launch the server, one must call its `async init()` and then `async start()` methods.
+
 ## Routes
 
 ### GET: /persons/id
@@ -164,9 +177,13 @@ CREATE TABLE person (
 	telephone  TEXT NOT NULL
 )
 ```
+Id must auto increment !
+
 /!\ 
 To gain some time, use the provided `sqlite` database in `/backend/api/test/test.db` 
 /!\
+
+
 
 ##  Frontend
 
